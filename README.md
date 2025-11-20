@@ -1,7 +1,8 @@
 # React + Vite
 
 
-<img width="635" height="596" alt="clipboard_image_e35e813085f77d9231c2dac7dfe18ac5" src="https://github.com/user-attachments/assets/d563596b-b986-40db-8e96-50a49fec1963" />
+<img width="638" height="604" alt="image" src="https://github.com/user-attachments/assets/752fc038-d528-47e9-9a23-fab0c31fed08" />
+
 
 
 
